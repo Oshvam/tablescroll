@@ -1,0 +1,4 @@
+# Translations for module TableScroll
+# Dolibarr language file
+
+TableScrollDescription = Mejora la navegación horizontal en tablas: drag-to-scroll, scrollbar arriba y fix de layout.
